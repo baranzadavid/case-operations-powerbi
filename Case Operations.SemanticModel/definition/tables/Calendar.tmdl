@@ -1,0 +1,33 @@
+table Calendar
+	lineageTag: 25297258-3b94-5d1a-b0ab-2521e203ac78
+	dataCategory: Time
+
+	column Date
+		dataType: dateTime
+		isKey
+		formatString: yyyy-mm-dd
+		lineageTag: fb962737-211f-531d-a55a-a0f4fffa1e51
+		summarizeBy: none
+		sourceColumn: Date
+
+		annotation SummarizationSetBy = Automatic
+
+	column Month
+		dataType: string
+		lineageTag: 4be9afc4-4df3-585d-aabd-7d8bc67ca675
+		summarizeBy: none
+		sourceColumn: Month
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Calendar = m
+		mode: import
+		source =
+				let
+				    Source = Table.FromRows(Json.Document(Binary.Decompress(Binary.FromText("ddlBaqBAGITRu2SdgVS1tnqWkPtfY7IZphUfuJFv9eCvVX9/f/Sr889Xfr+Pz38/Hz+fS6jCUNgUdoWpcCicChdCvhQkj+SRPJJH8kgeySN5JK/klbySV/JKXskreSWv5JV8SD7e5V1n0HuowlDYFHaFqXAonAoXwjKDR5A8kkfySB7JI3kkj+SRvJJX8kpeySt5Ja/klbzv8rHe7riHKgyFTWFXmAqHwqlwISy3+wiSR/JIHskjeSSP5JE8klfySl7JK3klr+SVvJJX8ko+JB/v8m2dwXYPVRgKm8KuMBUOhVPhQlhm8AiSR/JIHskjeSSP5JE8klfySl7JK3klr+SVvJJX8ko+3uX7eu37PVRhKGwKu8JUOBROhQthufZHkDySR/JIHskjeSSP5JG8klfySl7JK3klr+SVvJJX8iH5eJfPdQbzHqowFDaFXWEqHAqnwoWwzOARJI/kkTySR/JIHskjeSSv5JW8klfySl7JK3klr+SVfLzLj/Xaj3uowlDYFHaFqXAonAoXwnLtjyB5JI/kkTySR/JIHskjeSWv5JW8klfySl7JK3klr+RD8vEuP9cZnPdQhaGwKewKU+FQOBUuhGUGjyB5JI/kkTySR/JIHskjeSWv5JW8klfySl7JK3klr+RD8vEuv9YZXPdQhaGwKewKU+FQOBUuhGUGjyB5JI/kkTySR/JIHskjeSWv5JW8klfySl7JK3klr+TjVZ6v5dp/z+IWqjAUNoVdYSocCqfChfD/2p9B8kgeySN5JI/kkTySR/JKXskreSWv5JW8klfySl7Jh+TjXb6+1yb3UIWhsCnsClPhUDgVLoRlBo8geSSP5JE8kkfySB7JI3klr+SVvJJX8kpeySt5Ja/k412+Psum91CFobAp7ApT4VA4FS6E5dofQfJIHskjeSSP5JE8kkfySl7JK3klr+SVvJJX8kpeyYfk4yb/+Qs=", BinaryEncoding.Base64), Compression.Deflate)), let _t = ((type nullable text) meta [Serialized.Text = true]) in type table [#"Date" = _t, #"Month" = _t]),
+				    Typed = Table.TransformColumnTypes(Source, {{"Date", type date}, {"Month", type text}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table
+

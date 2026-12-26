@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "SemanticModel",
+    "displayName": "Case Operations"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "d810daea-e8ac-527d-9eb5-a9468eeccf11"
+  }
+}

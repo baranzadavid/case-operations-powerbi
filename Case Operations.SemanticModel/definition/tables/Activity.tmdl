@@ -1,0 +1,33 @@
+table Activity
+	lineageTag: 1ca17f70-9d1f-594d-bc7e-73e4557264b3
+
+	column Activity
+		dataType: string
+		lineageTag: 3781cdf2-a0f6-50e5-babe-7cb138a9a33f
+		summarizeBy: none
+		sourceColumn: Activity
+		sortByColumn: 'Activity Order'
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Activity Order'
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: c9cb5484-ed30-5686-858a-7877d9687bfc
+		summarizeBy: none
+		sourceColumn: Activity Order
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Activity = m
+		mode: import
+		source =
+				let
+				    Source = Table.FromRows(Json.Document(Binary.Decompress(Binary.FromText("Jcw9CsAgDEDhq0hml/7doEvHQjdxkBAwaCNYbentK3b9HjxjYJPiAoGGAaw2sCasJ0lR6AlD47HzQeiF0UWV6WZ6Wph62KuLXF6FSUpOsfn8fwj54iQNFrD2Aw==", BinaryEncoding.Base64), Compression.Deflate)), let _t = ((type nullable text) meta [Serialized.Text = true]) in type table [#"Activity" = _t, #"Activity Order" = _t]),
+				    Typed = Table.TransformColumnTypes(Source, {{"Activity", type text}, {"Activity Order", Int64.Type}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table
+

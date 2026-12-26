@@ -1,0 +1,345 @@
+Case ID,Case Type,Office,Opened On
+CASE-2026-0001,Parcel merge,Central Office,2026-02-03
+CASE-2026-0002,Change of use,South Office,2026-09-19
+CASE-2026-0003,Parcel merge,North Office,2026-08-16
+CASE-2026-0004,Boundary update,Central Office,2026-06-06
+CASE-2026-0005,Change of use,North Office,2026-03-25
+CASE-2026-0006,Change of use,Central Office,2026-05-30
+CASE-2026-0008,Parcel merge,Central Office,2026-06-20
+CASE-2026-0009,Change of use,Central Office,2026-06-18
+CASE-2026-0010,Parcel merge,South Office,2026-09-14
+CASE-2026-0011,Parcel merge,South Office,2026-06-06
+CASE-2026-0012,Boundary update,North Office,2026-08-10
+CASE-2026-0013,Boundary update,Central Office,2026-01-26
+CASE-2026-0014,Parcel merge,North Office,2026-01-08
+CASE-2026-0015,Boundary update,Central Office,2026-03-24
+CASE-2026-0016,Boundary update,Central Office,2026-06-29
+CASE-2026-0019,Boundary update,South Office,2026-05-22
+CASE-2026-0020,New construction,South Office,2026-06-25
+CASE-2026-0021,New construction,North Office,2026-01-10
+CASE-2026-0022,Parcel merge,North Office,2026-06-03
+CASE-2026-0024,Parcel merge,Central Office,2026-04-19
+CASE-2026-0025,New construction,South Office,2026-02-07
+CASE-2026-0027,Boundary update,North Office,2026-04-02
+CASE-2026-0029,Parcel merge,South Office,2026-08-22
+CASE-2026-0030,Boundary update,North Office,2026-02-01
+CASE-2026-0031,Change of use,Central Office,2026-07-10
+CASE-2026-0032,Boundary update,Central Office,2026-08-10
+CASE-2026-0034,Boundary update,South Office,2026-02-13
+CASE-2026-0035,Change of use,South Office,2026-04-14
+CASE-2026-0036,Parcel merge,North Office,2026-01-14
+CASE-2026-0037,Parcel merge,South Office,2026-08-13
+CASE-2026-0038,Boundary update,Central Office,2026-06-02
+CASE-2026-0039,Boundary update,North Office,2026-05-20
+CASE-2026-0040,Change of use,Central Office,2026-07-01
+CASE-2026-0041,Change of use,Central Office,2026-09-21
+CASE-2026-0042,Change of use,Central Office,2026-04-30
+CASE-2026-0043,Parcel merge,South Office,2026-07-08
+CASE-2026-0044,New construction,North Office,2026-01-30
+CASE-2026-0045,New construction,South Office,2026-06-21
+CASE-2026-0046,Boundary update,North Office,2026-06-08
+CASE-2026-0047,New construction,Central Office,2026-01-18
+CASE-2026-0048,Boundary update,South Office,2026-04-03
+CASE-2026-0049,Parcel merge,South Office,2026-06-29
+CASE-2026-0050,Change of use,North Office,2026-07-31
+CASE-2026-0051,Change of use,South Office,2026-06-27
+CASE-2026-0052,New construction,Central Office,2026-09-29
+CASE-2026-0054,New construction,North Office,2026-01-23
+CASE-2026-0055,Change of use,South Office,2026-09-06
+CASE-2026-0057,Parcel merge,South Office,2026-09-28
+CASE-2026-0058,New construction,Central Office,2026-02-18
+CASE-2026-0059,New construction,South Office,2026-07-08
+CASE-2026-0060,Parcel merge,South Office,2026-03-28
+CASE-2026-0061,Change of use,Central Office,2026-09-19
+CASE-2026-0062,Parcel merge,Central Office,2026-01-24
+CASE-2026-0063,New construction,Central Office,2026-04-24
+CASE-2026-0064,Boundary update,Central Office,2026-01-21
+CASE-2026-0065,Change of use,Central Office,2026-03-25
+CASE-2026-0066,Boundary update,Central Office,2026-06-03
+CASE-2026-0067,Change of use,North Office,2026-01-14
+CASE-2026-0068,Parcel merge,North Office,2026-02-14
+CASE-2026-0069,Parcel merge,Central Office,2026-02-04
+CASE-2026-0073,Boundary update,South Office,2026-05-31
+CASE-2026-0074,New construction,North Office,2026-07-31
+CASE-2026-0075,Boundary update,Central Office,2026-04-24
+CASE-2026-0076,New construction,North Office,2026-01-23
+CASE-2026-0078,Change of use,Central Office,2026-02-06
+CASE-2026-0079,Change of use,South Office,2026-09-12
+CASE-2026-0080,Change of use,Central Office,2026-03-26
+CASE-2026-0081,New construction,Central Office,2026-06-24
+CASE-2026-0082,New construction,North Office,2026-03-14
+CASE-2026-0083,Boundary update,South Office,2026-10-08
+CASE-2026-0084,Change of use,North Office,2026-04-09
+CASE-2026-0085,Change of use,Central Office,2026-05-21
+CASE-2026-0086,Parcel merge,Central Office,2026-04-10
+CASE-2026-0087,Change of use,South Office,2026-07-18
+CASE-2026-0088,Boundary update,North Office,2026-04-15
+CASE-2026-0090,Boundary update,Central Office,2026-07-03
+CASE-2026-0091,Boundary update,South Office,2026-09-29
+CASE-2026-0092,New construction,North Office,2026-08-02
+CASE-2026-0093,Boundary update,South Office,2026-03-23
+CASE-2026-0094,New construction,South Office,2026-04-04
+CASE-2026-0096,New construction,Central Office,2026-05-15
+CASE-2026-0097,Boundary update,Central Office,2026-03-20
+CASE-2026-0098,Boundary update,Central Office,2026-01-19
+CASE-2026-0101,Boundary update,Central Office,2026-06-29
+CASE-2026-0102,Change of use,Central Office,2026-06-02
+CASE-2026-0103,Boundary update,South Office,2026-09-18
+CASE-2026-0104,Boundary update,Central Office,2026-05-21
+CASE-2026-0105,Parcel merge,South Office,2026-09-26
+CASE-2026-0106,Parcel merge,South Office,2026-04-21
+CASE-2026-0107,Boundary update,North Office,2026-03-09
+CASE-2026-0108,New construction,Central Office,2026-06-02
+CASE-2026-0109,Change of use,Central Office,2026-03-16
+CASE-2026-0110,Parcel merge,North Office,2026-07-15
+CASE-2026-0111,New construction,Central Office,2026-09-07
+CASE-2026-0112,Boundary update,Central Office,2026-06-17
+CASE-2026-0113,Parcel merge,South Office,2026-07-10
+CASE-2026-0114,New construction,Central Office,2026-01-12
+CASE-2026-0115,Boundary update,North Office,2026-02-20
+CASE-2026-0116,Boundary update,Central Office,2026-05-26
+CASE-2026-0117,New construction,North Office,2026-01-18
+CASE-2026-0118,Parcel merge,Central Office,2026-07-11
+CASE-2026-0119,New construction,South Office,2026-10-05
+CASE-2026-0120,Boundary update,Central Office,2026-06-04
+CASE-2026-0121,New construction,South Office,2026-03-13
+CASE-2026-0125,Parcel merge,Central Office,2026-05-29
+CASE-2026-0126,Change of use,North Office,2026-06-10
+CASE-2026-0128,Change of use,South Office,2026-09-08
+CASE-2026-0129,Parcel merge,Central Office,2026-03-03
+CASE-2026-0130,New construction,South Office,2026-09-08
+CASE-2026-0131,Change of use,North Office,2026-04-05
+CASE-2026-0132,Change of use,South Office,2026-07-26
+CASE-2026-0133,Boundary update,North Office,2026-10-08
+CASE-2026-0135,Parcel merge,South Office,2026-03-03
+CASE-2026-0136,Change of use,North Office,2026-05-27
+CASE-2026-0137,Boundary update,South Office,2026-06-25
+CASE-2026-0138,New construction,South Office,2026-08-08
+CASE-2026-0139,Parcel merge,South Office,2026-03-15
+CASE-2026-0140,Boundary update,Central Office,2026-02-02
+CASE-2026-0141,Parcel merge,North Office,2026-07-01
+CASE-2026-0143,Parcel merge,South Office,2026-04-26
+CASE-2026-0144,New construction,South Office,2026-02-06
+CASE-2026-0145,Boundary update,Central Office,2026-06-04
+CASE-2026-0146,New construction,South Office,2026-07-01
+CASE-2026-0147,Change of use,Central Office,2026-02-09
+CASE-2026-0148,Parcel merge,South Office,2026-04-01
+CASE-2026-0149,Parcel merge,Central Office,2026-06-28
+CASE-2026-0150,Parcel merge,North Office,2026-05-23
+CASE-2026-0151,Change of use,South Office,2026-06-03
+CASE-2026-0152,Change of use,North Office,2026-07-08
+CASE-2026-0153,Change of use,South Office,2026-02-01
+CASE-2026-0155,Parcel merge,North Office,2026-02-08
+CASE-2026-0156,Parcel merge,North Office,2026-05-03
+CASE-2026-0157,Boundary update,Central Office,2026-04-21
+CASE-2026-0158,Change of use,Central Office,2026-01-31
+CASE-2026-0159,Parcel merge,Central Office,2026-02-08
+CASE-2026-0160,New construction,Central Office,2026-05-31
+CASE-2026-0161,Parcel merge,Central Office,2026-03-04
+CASE-2026-0162,New construction,North Office,2026-03-20
+CASE-2026-0163,Boundary update,Central Office,2026-06-10
+CASE-2026-0164,Change of use,South Office,2026-01-10
+CASE-2026-0165,Change of use,Central Office,2026-07-26
+CASE-2026-0166,New construction,Central Office,2026-09-03
+CASE-2026-0167,Boundary update,South Office,2026-07-28
+CASE-2026-0168,Change of use,North Office,2026-04-09
+CASE-2026-0169,Change of use,Central Office,2026-02-24
+CASE-2026-0170,Change of use,North Office,2026-05-21
+CASE-2026-0171,Boundary update,Central Office,2026-02-21
+CASE-2026-0172,Change of use,South Office,2026-06-19
+CASE-2026-0173,New construction,Central Office,2026-06-23
+CASE-2026-0175,Boundary update,Central Office,2026-03-11
+CASE-2026-0176,Parcel merge,Central Office,2026-02-07
+CASE-2026-0178,Parcel merge,North Office,2026-01-29
+CASE-2026-0179,Change of use,North Office,2026-01-13
+CASE-2026-0180,Parcel merge,South Office,2026-05-28
+CASE-2026-0181,New construction,Central Office,2026-09-25
+CASE-2026-0182,Parcel merge,South Office,2026-04-04
+CASE-2026-0183,Boundary update,North Office,2026-10-03
+CASE-2026-0186,Change of use,North Office,2026-02-02
+CASE-2026-0187,Boundary update,North Office,2026-01-27
+CASE-2026-0188,New construction,North Office,2026-07-01
+CASE-2026-0189,Parcel merge,Central Office,2026-04-02
+CASE-2026-0190,Parcel merge,Central Office,2026-08-25
+CASE-2026-0191,Parcel merge,Central Office,2026-02-25
+CASE-2026-0192,Parcel merge,Central Office,2026-03-10
+CASE-2026-0193,New construction,Central Office,2026-03-15
+CASE-2026-0194,New construction,North Office,2026-09-13
+CASE-2026-0195,Boundary update,North Office,2026-04-24
+CASE-2026-0196,Change of use,North Office,2026-07-07
+CASE-2026-0198,New construction,South Office,2026-04-10
+CASE-2026-0200,Parcel merge,North Office,2026-03-04
+CASE-2026-0201,Boundary update,Central Office,2026-06-20
+CASE-2026-0202,Change of use,South Office,2026-07-02
+CASE-2026-0203,Parcel merge,North Office,2026-09-09
+CASE-2026-0205,Boundary update,Central Office,2026-01-24
+CASE-2026-0207,Change of use,Central Office,2026-05-10
+CASE-2026-0209,New construction,North Office,2026-03-07
+CASE-2026-0210,Parcel merge,North Office,2026-06-18
+CASE-2026-0213,Parcel merge,Central Office,2026-09-19
+CASE-2026-0214,New construction,Central Office,2026-03-26
+CASE-2026-0215,Change of use,Central Office,2026-03-27
+CASE-2026-0216,Change of use,Central Office,2026-02-26
+CASE-2026-0217,Boundary update,Central Office,2026-03-13
+CASE-2026-0218,New construction,Central Office,2026-05-28
+CASE-2026-0219,New construction,South Office,2026-06-28
+CASE-2026-0221,New construction,North Office,2026-03-25
+CASE-2026-0222,Change of use,South Office,2026-01-06
+CASE-2026-0223,Parcel merge,Central Office,2026-04-18
+CASE-2026-0224,New construction,Central Office,2026-04-09
+CASE-2026-0225,New construction,Central Office,2026-08-12
+CASE-2026-0227,Parcel merge,North Office,2026-09-26
+CASE-2026-0228,New construction,Central Office,2026-03-29
+CASE-2026-0229,New construction,Central Office,2026-07-06
+CASE-2026-0230,Boundary update,North Office,2026-03-04
+CASE-2026-0231,Change of use,Central Office,2026-06-27
+CASE-2026-0232,Boundary update,South Office,2026-04-08
+CASE-2026-0233,Change of use,Central Office,2026-02-04
+CASE-2026-0234,Parcel merge,Central Office,2026-09-28
+CASE-2026-0235,New construction,Central Office,2026-08-04
+CASE-2026-0236,New construction,South Office,2026-03-30
+CASE-2026-0237,Boundary update,Central Office,2026-02-16
+CASE-2026-0238,New construction,North Office,2026-07-03
+CASE-2026-0239,Parcel merge,South Office,2026-06-30
+CASE-2026-0240,Change of use,South Office,2026-08-07
+CASE-2026-0241,New construction,Central Office,2026-02-04
+CASE-2026-0242,New construction,South Office,2026-07-25
+CASE-2026-0243,Parcel merge,Central Office,2026-05-19
+CASE-2026-0244,Parcel merge,North Office,2026-09-18
+CASE-2026-0246,New construction,Central Office,2026-08-12
+CASE-2026-0247,Boundary update,North Office,2026-08-20
+CASE-2026-0248,Change of use,North Office,2026-02-26
+CASE-2026-0249,Change of use,North Office,2026-03-03
+CASE-2026-0250,Boundary update,Central Office,2026-07-09
+CASE-2026-0251,Parcel merge,North Office,2026-07-18
+CASE-2026-0252,Parcel merge,North Office,2026-09-13
+CASE-2026-0253,Boundary update,North Office,2026-02-20
+CASE-2026-0254,Parcel merge,North Office,2026-01-06
+CASE-2026-0255,Change of use,Central Office,2026-02-06
+CASE-2026-0258,New construction,Central Office,2026-06-03
+CASE-2026-0260,New construction,Central Office,2026-08-27
+CASE-2026-0261,New construction,North Office,2026-03-08
+CASE-2026-0264,Change of use,Central Office,2026-01-23
+CASE-2026-0265,Boundary update,South Office,2026-04-27
+CASE-2026-0266,Parcel merge,North Office,2026-02-22
+CASE-2026-0267,Parcel merge,South Office,2026-07-11
+CASE-2026-0268,Change of use,South Office,2026-03-03
+CASE-2026-0269,Boundary update,South Office,2026-03-08
+CASE-2026-0270,Parcel merge,North Office,2026-06-02
+CASE-2026-0271,Parcel merge,Central Office,2026-07-26
+CASE-2026-0272,Boundary update,Central Office,2026-01-06
+CASE-2026-0273,New construction,South Office,2026-08-25
+CASE-2026-0274,Boundary update,Central Office,2026-07-31
+CASE-2026-0275,New construction,North Office,2026-06-10
+CASE-2026-0276,Change of use,North Office,2026-09-21
+CASE-2026-0278,New construction,North Office,2026-06-25
+CASE-2026-0279,Boundary update,North Office,2026-02-12
+CASE-2026-0280,Change of use,North Office,2026-07-20
+CASE-2026-0281,Change of use,North Office,2026-05-25
+CASE-2026-0283,New construction,North Office,2026-08-06
+CASE-2026-0284,New construction,Central Office,2026-02-18
+CASE-2026-0285,Boundary update,South Office,2026-08-16
+CASE-2026-0286,Boundary update,Central Office,2026-05-30
+CASE-2026-0287,Change of use,Central Office,2026-01-17
+CASE-2026-0288,Parcel merge,North Office,2026-03-11
+CASE-2026-0289,Parcel merge,Central Office,2026-09-23
+CASE-2026-0290,Change of use,South Office,2026-04-27
+CASE-2026-0291,Parcel merge,Central Office,2026-09-08
+CASE-2026-0292,New construction,South Office,2026-06-07
+CASE-2026-0293,Parcel merge,North Office,2026-07-25
+CASE-2026-0294,Boundary update,Central Office,2026-01-06
+CASE-2026-0295,New construction,Central Office,2026-08-08
+CASE-2026-0296,Parcel merge,Central Office,2026-06-30
+CASE-2026-0297,New construction,South Office,2026-03-20
+CASE-2026-0298,Parcel merge,South Office,2026-08-31
+CASE-2026-0300,New construction,North Office,2026-03-27
+CASE-2026-0303,New construction,North Office,2026-03-04
+CASE-2026-0304,Change of use,North Office,2026-02-01
+CASE-2026-0305,Parcel merge,Central Office,2026-02-16
+CASE-2026-0306,Parcel merge,Central Office,2026-01-22
+CASE-2026-0307,Boundary update,North Office,2026-07-22
+CASE-2026-0308,Change of use,North Office,2026-08-18
+CASE-2026-0309,Parcel merge,Central Office,2026-10-06
+CASE-2026-0310,Change of use,Central Office,2026-03-28
+CASE-2026-0311,Boundary update,North Office,2026-05-30
+CASE-2026-0312,Change of use,Central Office,2026-06-22
+CASE-2026-0313,Parcel merge,North Office,2026-03-28
+CASE-2026-0314,Parcel merge,Central Office,2026-06-16
+CASE-2026-0315,Change of use,North Office,2026-10-07
+CASE-2026-0316,New construction,Central Office,2026-07-09
+CASE-2026-0317,New construction,Central Office,2026-08-12
+CASE-2026-0318,New construction,South Office,2026-08-19
+CASE-2026-0319,Change of use,Central Office,2026-06-11
+CASE-2026-0320,Parcel merge,Central Office,2026-08-08
+CASE-2026-0321,Boundary update,North Office,2026-07-23
+CASE-2026-0322,Change of use,North Office,2026-07-10
+CASE-2026-0323,Change of use,Central Office,2026-01-11
+CASE-2026-0324,Change of use,Central Office,2026-02-21
+CASE-2026-0325,Change of use,Central Office,2026-08-25
+CASE-2026-0326,Parcel merge,North Office,2026-05-15
+CASE-2026-0327,Boundary update,South Office,2026-07-01
+CASE-2026-0329,Change of use,North Office,2026-09-09
+CASE-2026-0330,Boundary update,Central Office,2026-04-25
+CASE-2026-0331,Boundary update,Central Office,2026-08-08
+CASE-2026-0332,Parcel merge,South Office,2026-06-09
+CASE-2026-0333,New construction,South Office,2026-04-03
+CASE-2026-0334,Boundary update,Central Office,2026-07-05
+CASE-2026-0335,Parcel merge,Central Office,2026-03-29
+CASE-2026-0336,Parcel merge,Central Office,2026-10-02
+CASE-2026-0337,Parcel merge,Central Office,2026-05-30
+CASE-2026-0338,Boundary update,Central Office,2026-09-10
+CASE-2026-0340,New construction,Central Office,2026-04-25
+CASE-2026-0341,Boundary update,North Office,2026-05-29
+CASE-2026-0342,Boundary update,Central Office,2026-08-15
+CASE-2026-0343,Parcel merge,North Office,2026-05-01
+CASE-2026-0344,Parcel merge,Central Office,2026-06-24
+CASE-2026-0345,Change of use,North Office,2026-01-05
+CASE-2026-0346,New construction,Central Office,2026-06-09
+CASE-2026-0347,Parcel merge,Central Office,2026-05-18
+CASE-2026-0350,Boundary update,North Office,2026-06-02
+CASE-2026-0351,New construction,North Office,2026-03-05
+CASE-2026-0352,Change of use,South Office,2026-09-03
+CASE-2026-0353,New construction,South Office,2026-08-09
+CASE-2026-0354,Change of use,Central Office,2026-03-07
+CASE-2026-0355,New construction,Central Office,2026-08-19
+CASE-2026-0356,Change of use,South Office,2026-05-18
+CASE-2026-0358,New construction,North Office,2026-04-19
+CASE-2026-0359,Change of use,South Office,2026-01-13
+CASE-2026-0360,Change of use,North Office,2026-01-18
+CASE-2026-0361,Parcel merge,North Office,2026-01-13
+CASE-2026-0362,Parcel merge,South Office,2026-06-25
+CASE-2026-0363,Parcel merge,Central Office,2026-03-26
+CASE-2026-0364,Boundary update,North Office,2026-06-22
+CASE-2026-0365,Change of use,South Office,2026-10-09
+CASE-2026-0366,Parcel merge,South Office,2026-03-05
+CASE-2026-0368,New construction,Central Office,2026-03-05
+CASE-2026-0369,Parcel merge,Central Office,2026-05-07
+CASE-2026-0370,New construction,Central Office,2026-06-05
+CASE-2026-0371,Change of use,North Office,2026-07-16
+CASE-2026-0372,Boundary update,South Office,2026-03-23
+CASE-2026-0373,New construction,South Office,2026-08-02
+CASE-2026-0374,Parcel merge,North Office,2026-02-09
+CASE-2026-0375,New construction,Central Office,2026-05-16
+CASE-2026-0376,Change of use,South Office,2026-04-13
+CASE-2026-0377,Change of use,South Office,2026-07-05
+CASE-2026-0378,Boundary update,South Office,2026-01-14
+CASE-2026-0379,Parcel merge,North Office,2026-08-15
+CASE-2026-0380,Change of use,South Office,2026-08-10
+CASE-2026-0381,Change of use,South Office,2026-08-17
+CASE-2026-0383,Change of use,North Office,2026-05-05
+CASE-2026-0384,Boundary update,Central Office,2026-07-16
+CASE-2026-0385,Boundary update,North Office,2026-06-11
+CASE-2026-0386,Boundary update,North Office,2026-07-04
+CASE-2026-0387,Boundary update,North Office,2026-06-03
+CASE-2026-0388,Change of use,Central Office,2026-05-29
+CASE-2026-0389,Boundary update,South Office,2026-08-25
+CASE-2026-0390,Change of use,South Office,2026-05-25
+CASE-2026-0391,Boundary update,North Office,2026-03-31
+CASE-2026-0392,Boundary update,Central Office,2026-06-06
+CASE-2026-0394,Change of use,Central Office,2026-05-10
+CASE-2026-0395,Boundary update,North Office,2026-02-10
+CASE-2026-0396,Boundary update,South Office,2026-06-20
+CASE-2026-0397,New construction,North Office,2026-06-01
+CASE-2026-0398,Boundary update,Central Office,2026-04-30
+CASE-2026-0399,New construction,North Office,2026-07-11
+CASE-2026-0400,Change of use,North Office,2026-05-26

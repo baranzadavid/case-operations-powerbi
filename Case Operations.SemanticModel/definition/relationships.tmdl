@@ -1,0 +1,24 @@
+relationship 4e7ca051-e2fd-5816-ab54-6747d3745fd1
+	fromColumn: Step.'Case ID'
+	toColumn: 'Case'.'Case ID'
+
+relationship 46ebba7e-aaa8-55c6-a9ff-eddcf309d4fd
+	fromColumn: Step.Activity
+	toColumn: Activity.Activity
+
+relationship 9dfbf8a9-995f-5829-9332-57483de70640
+	fromColumn: Step.'Entered On'
+	toColumn: Calendar.Date
+
+relationship f5861380-fff3-564c-9bf8-f845d1fb6449
+	fromColumn: Snapshot.'Case ID'
+	toColumn: 'Case'.'Case ID'
+
+relationship 99ba36b2-7b7a-50d4-a5e9-f3bb2eb31299
+	fromColumn: Snapshot.Activity
+	toColumn: Activity.Activity
+
+relationship f90da50c-bbb5-54a8-9dff-fcdb26feb7c7
+	fromColumn: Snapshot.'Snapshot Date'
+	toColumn: Calendar.Date
+

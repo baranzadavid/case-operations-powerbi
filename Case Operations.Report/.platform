@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Report",
+    "displayName": "Case Operations"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "3945566c-03f6-5644-b396-3664a7adbd3b"
+  }
+}

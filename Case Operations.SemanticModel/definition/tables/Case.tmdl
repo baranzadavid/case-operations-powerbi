@@ -1,0 +1,48 @@
+table 'Case'
+	lineageTag: d5427a45-f149-54f0-b9a9-f9685261079a
+
+	column 'Case ID'
+		dataType: string
+		isHidden
+		lineageTag: 34d0f0b6-4be4-548f-b37e-372f3f4d354c
+		summarizeBy: none
+		sourceColumn: Case ID
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Case Type'
+		dataType: string
+		lineageTag: 42f51af6-2f4b-5841-b204-483500a427d2
+		summarizeBy: none
+		sourceColumn: Case Type
+
+		annotation SummarizationSetBy = Automatic
+
+	column Office
+		dataType: string
+		lineageTag: dde7f34c-3da7-5137-a99c-9e180e155d94
+		summarizeBy: none
+		sourceColumn: Office
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Opened On'
+		dataType: dateTime
+		formatString: yyyy-mm-dd
+		lineageTag: 67275192-2c78-559b-b601-8611fd114ca3
+		summarizeBy: none
+		sourceColumn: Opened On
+
+		annotation SummarizationSetBy = Automatic
+
+	partition 'Case' = m
+		mode: import
+		source =
+				let
+				    Source = Table.FromRows(Json.Document(Binary.Decompress(Binary.FromText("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", BinaryEncoding.Base64), Compression.Deflate)), let _t = ((type nullable text) meta [Serialized.Text = true]) in type table [#"Case ID" = _t, #"Case Type" = _t, #"Office" = _t, #"Opened On" = _t]),
+				    Typed = Table.TransformColumnTypes(Source, {{"Case ID", type text}, {"Case Type", type text}, {"Office", type text}, {"Opened On", type date}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table
+
